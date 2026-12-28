@@ -1,22 +1,22 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-18T16:10:06.011Z",
+  "generatedAt": "2026-12-28T16:10:06.580Z",
   "timeZone": "Asia/Shanghai",
   "window": {
     "start": "2025-12-28",
-    "end": "2026-12-28",
+    "end": "2026-12-29",
     "weeks": 53
   },
-  "title": "111M AI tokens in the last year",
+  "title": "156M AI tokens in the last year",
   "totals": {
-    "uncachedInputTokens": 700713,
-    "outputTokens": 787426,
-    "cacheReadTokens": 109723264,
+    "uncachedInputTokens": 1150455,
+    "outputTokens": 1142729,
+    "cacheReadTokens": 153259008,
     "cacheWriteTokens": 0,
-    "requests": 675,
-    "totalTokens": 111211403
+    "requests": 1008,
+    "totalTokens": 155552192
   },
-  "sessionsWithUsage": 16,
+  "sessionsWithUsage": 29,
   "days": [
     {
       "date": "2026-08-14",
@@ -107,12 +107,21 @@
       "cacheWriteTokens": 0,
       "requests": 14,
       "totalTokens": 1482275
+    },
+    {
+      "date": "2026-12-28",
+      "uncachedInputTokens": 449742,
+      "outputTokens": 355303,
+      "cacheReadTokens": 43535744,
+      "cacheWriteTokens": 0,
+      "requests": 333,
+      "totalTokens": 44340789
     }
   ],
   "diagnostics": {
     "source": "session-log",
-    "sessions": 20,
-    "files": 20,
+    "sessions": 32,
+    "files": 32,
     "skippedFrames": 0,
     "corruptLines": 0
   }
